@@ -1,0 +1,295 @@
+/* ========== Responsive Styles ========== */
+
+@media (max-width: 992px) {
+
+  .navbar .brand-name {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+
+  .navbar .brand-tagline {
+    font-size: .75rem;
+    line-height: 1rem;
+  }
+
+  .navbar .navbar-nav .nav-icon p,
+  .navbar .user p {
+    display: block;
+    margin: 0;
+    font-size: .875rem;
+  }
+
+  .navbar .navbar-nav .nav-icon:hover,
+  .navbar .navbar-nav .nav-icon:hover i,
+  .navbar .navbar-nav .nav-icon:hover p,
+  .navbar .user:hover p {
+    color: var(--main-color);
+  }
+
+  .navbar .user {
+    cursor: pointer;
+  }
+
+  .recipe .container>.row {
+    height: auto;
+    flex-direction: column;
+  }
+
+  .recipe-img {
+    width: 100%;
+    max-width: 100%;
+    flex: 0 0 100%;
+    height: 420px;
+  }
+
+  .recipe .recipe-img img {
+    height: 420px;
+  }
+
+  .recipe-content {
+    width: 100%;
+    max-width: 100%;
+    flex: 0 0 100%;
+    height: auto;
+    padding: 2rem;
+  }
+
+  .recipe .recipe-body .tab-pane {
+    height: auto;
+    max-height: 320px;
+  }
+
+  .recipe .recipe-header .recipe-title h2 {
+    font-size: 26px;
+    line-height: 32px;
+  }
+
+  .recipe .recipe-body .nav-tabs {
+    gap: 0;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+
+  .recipe .recipe-body .nav-tabs li {
+    flex: 1;
+  }
+
+  .recipe .recipe-body button {
+    width: 100%;
+    white-space: nowrap;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  .recipe {
+    padding: 16px 8px;
+  }
+
+  .recipe-img {
+    height: 320px;
+  }
+
+  .recipe .recipe-img img {
+    height: 320px;
+  }
+
+  .recipe-content {
+    padding: 1.5rem;
+  }
+
+  .recipe .recipe-header .recipe-title h2 {
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+  .recipe .recipe-header .recipe-title {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .recipe .recipe-header .recipe-subtitle p {
+    font-size: 0.95rem;
+  }
+
+  .recipe .recipe-img .recipe-cook p {
+    font-size: 12px;
+  }
+
+  .recipe .recipe-img .recipe-cook h5 {
+    font-size: 13px;
+  }
+
+  .recipe .recipe-body button {
+    font-size: 12px;
+    padding: 6px 4px;
+    width: 100%;
+  }
+
+  .recipe .recipe-body button i {
+    font-size: 14px;
+  }
+
+  .recipe .recipe-body .recipe-nutrition .col-6 {
+    width: 100%;
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .recipe .recipe-img .recipe-feedback {
+    top: 12px;
+    left: 12px;
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .recipe .recipe-img .recipe-cook {
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 576px) {
+
+  .navbar {
+    padding: 12px 16px;
+  }
+
+  .navbar .brand-name {
+    font-size: 1.1rem;
+  }
+
+  .navbar .brand-tagline {
+    font-size: 0.75rem;
+  }
+
+  .navbar .brand-logo {
+    width: 38px;
+    height: 38px;
+    font-size: 0.95rem;
+    margin-right: 0.5rem;
+  }
+
+  .navbar .navbar-nav .nav-icon p,
+  .navbar .user p {
+    font-size: 14px;
+  }
+
+  .recipe {
+    padding: 12px 6px;
+  }
+
+  .recipe-img {
+    height: 260px;
+  }
+
+  .recipe .recipe-img img {
+    height: 260px;
+  }
+
+  .recipe-content {
+    padding: 1rem;
+  }
+
+  .recipe .recipe-header .recipe-title h2 {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .recipe .recipe-header .recipe-tags span {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
+
+  .recipe-actions button {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+
+  .recipe .recipe-header .recipe-note h3 {
+    font-size: 13px;
+  }
+
+  .recipe .recipe-header .recipe-note p {
+    font-size: 12px;
+  }
+
+  .recipe .recipe-body button {
+    font-size: 10px;
+    padding: 5px 2px;
+    width: 100%;
+  }
+
+  .recipe .recipe-body button i {
+    font-size: 12px;
+  }
+
+  .recipe .recipe-body .tab-pane {
+    max-height: 280px;
+  }
+
+  .recipe .recipe-body .recipe-ingredients ul li p {
+    font-size: 14px;
+  }
+
+  .recipe .recipe-body .recipe-ingredients ul li span {
+    width: 20px;
+    height: 20px;
+    font-size: 11px;
+  }
+
+  .recipe .recipe-body .recipe-instructions ul li span {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .recipe .recipe-body .recipe-nutrition .element {
+    padding: 10px 12px;
+  }
+
+  .recipe .recipe-body .recipe-nutrition .element h3 {
+    font-size: 16px;
+  }
+
+  .recipe .recipe-body .recipe-nutrition .element .icon {
+    width: 32px;
+    height: 32px;
+    margin-right: 8px;
+  }
+
+  .recipe .recipe-body .recipe-tips .tip {
+    padding: 10px 12px;
+  }
+
+  .recipe .recipe-body .recipe-tips .tip p {
+    font-size: 13px;
+  }
+
+  .recipe .recipe-img .recipe-cook {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .recipe .recipe-img .recipe-cook .icon i {
+    font-size: 1rem;
+  }
+
+  .recipe .recipe-footer button {
+    padding: 0.6rem 1rem;
+    font-size: 14px;
+  }
+
+  .recipe-footer {
+    margin-top: 1.2rem;
+  }
+}
